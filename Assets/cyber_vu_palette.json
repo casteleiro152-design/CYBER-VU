@@ -1,0 +1,12 @@
+{
+  "theme": "Cyber VU - Purple & Primary Blue Analog Studio Hardware",
+  "colors": {
+    "chassis_blue": "#131936",
+    "chassis_purple": "#1b1338",
+    "electric_cyan": "#00d4ff",
+    "primary_blue": "#2563eb",
+    "neon_purple": "#a855f7",
+    "clip_red": "#ff2a55",
+    "vu_backlight": "#f5e0b8"
+  }
+}

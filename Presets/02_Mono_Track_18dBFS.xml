@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CyberVUState>
+  <PARAM id="trimL" value="0.0"/>
+  <PARAM id="trimR" value="0.0"/>
+  <PARAM id="stereoLink" value="1"/>
+  <PARAM id="calibration" value="-18.0"/>
+  <PARAM id="meterMode" value="0"/>
+  <PARAM id="fastResponse" value="0"/>
+  <PARAM id="monoMode" value="1"/>
+  <PARAM id="bypass" value="0"/>
+</CyberVUState>
